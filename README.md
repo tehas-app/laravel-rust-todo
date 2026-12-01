@@ -56,3 +56,7 @@ every todo, as in fu-todo. Put a proxy in front for TLS, auth and rate limiting.
 - With JavaScript disabled, an Inertia page only renders if SSR is on (`INERTIA_SSR=true`, `npm run build:ssr`).
   Over plain HTTP on a host other than localhost, browsers omit `Sec-Fetch-Site`. A no-JS form post there needs a CSRF
   token, which this page does not render.
+
+## License
+
+Apache License 2.0. See [LICENSE](LICENSE).
